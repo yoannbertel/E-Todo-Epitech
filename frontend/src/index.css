@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Comfortaa:wght@300..700&display=swap');
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* toute mais varible pour le projet de e-todo */
+:root {
+  --background-color-dark: linear-gradient(0deg, #1D3E69 0%, #000000 70%);
+  --background-color-light: linear-gradient(180deg, #ffffff 0%, #77AFF7 100%);
+  --toggle-bg: #f0eb9d;
+  --toggle-fg: #ffd000;
+  --black: #000000;
+  --white: #ffffff;
+}
+
+[data-mode="dark"] {
+  --primary-text-color: #f6f6f6;
+  --toggle-bg: #283452;
+  --toggle-fg: #00a6ff;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+.container-dashboard {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  font-family: 'Comfortaa', sans-serif;
+
+  width: 100%;
+  height: 130vh;
+  background-color: #2c3542;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  perspective: 100rem;
+}
+
